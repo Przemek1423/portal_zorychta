@@ -25,7 +25,7 @@ pipeline {
     }
 
     environment {
-        PORTAL_TEST_URL = 'http://192.168.60.12'
+        PORTAL_TEST_URL = 'http://www-test.zorychta.lan'
     }
 
     stages {
